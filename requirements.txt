@@ -1,1 +1,10 @@
 kagglehub
+librosa
+pandas
+numpy
+noisereduce
+scipy
+joblib
+matplotlib
+seaborn
+scikit-learn
